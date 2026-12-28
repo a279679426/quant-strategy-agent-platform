@@ -1,17 +1,31 @@
-# quant-strategy-agent-platform
+# Quantitative Strategy Research Platform
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Research platform for agent-assisted quantitative strategy workflows.**
+Connect a strategy brief to its candidates, backtests and experiment records. Trace a result back to the data and parameters that produced it.
 
-Explore the backend and front end with sample data to understand the research workflow.
+```mermaid
+flowchart LR
+  A["Brief"] --> B["Strategy candidates"] --> C["Market data"] --> D["Backtest"] --> E["Experiment log"]
+```
 
-## Getting started
+## Quick start
 
-Follow the environment and backend setup; configure research inputs separately.
+Start the Python backend in Conda. These commands avoid the machine-specific Conda paths in the launcher scripts.
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+```sh
+conda env create -f environment.yml
+conda activate quant-strategy-agent
+cd backend
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8300
+```
 
-## Project entry point
+Activate the same environment in another terminal. From the repository root enter frontend, run `pnpm install` and `pnpm dev`. Hold the strategy and date range fixed while changing one parameter.
 
-[environment.yml](environment.yml)
+## Usage notes
+
+Check the market data source, model settings and cache first. Use synthetic data to test the pipeline and report synthetic and observed results separately.
+
+## Files and resources
+
+[environment.yml](environment.yml) · [backend/app/services/orchestrator.py](backend/app/services/orchestrator.py) · [backend/app/services/backtest.py](backend/app/services/backtest.py) · [backend/tests](backend/tests)

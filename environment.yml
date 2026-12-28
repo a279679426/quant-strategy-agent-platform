@@ -1,0 +1,27 @@
+name: quant-strategy-agent
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - nodejs=20
+  - pnpm
+  - pip
+  - numpy
+  - pandas
+  - pyyaml
+  - scikit-learn
+  - httpx
+  - uvicorn
+  - fastapi
+  - pydantic
+  - pydantic-settings
+  - python-dotenv
+  - python-multipart
+  - jinja2
+  - matplotlib
+  - pip:
+      - akshare
+      - baostock
+      - backtrader
+      - langgraph
+      - orjson

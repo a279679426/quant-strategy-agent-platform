@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.pyc
+*.pyo
+*.log
+backend/data/vector_index.pkl
+backend/data/vector_corpus.pkl
+

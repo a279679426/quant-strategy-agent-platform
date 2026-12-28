@@ -1,6 +1,8 @@
 # Quantitative Strategy Research Platform
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/quant-strategy-agent-platform.html)
+
+## How can I reproduce a strategy backtest from its data and parameter history?
 
 Connect a strategy brief to its candidates, backtests and experiment records. Trace a result back to the data and parameters that produced it.
 

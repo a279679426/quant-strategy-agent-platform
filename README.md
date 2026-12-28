@@ -1,6 +1,8 @@
 # 量化策略研究平台
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/quant-strategy-agent-platform.html)
+
+## 怎么追溯一次量化回测用了哪份数据和参数？
 
 把策略需求、候选方案、回测和实验记录放在同一条研究流程里，便于追查一次结果用了哪份数据和参数。
 

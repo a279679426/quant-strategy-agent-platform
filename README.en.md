@@ -26,6 +26,8 @@ Activate the same environment in another terminal. From the repository root ente
 
 ## Usage notes
 
+Python 3.13 compiled the backend sources. No strategy service or backtest was run.
+
 Check the market data source, model settings and cache first. Use synthetic data to test the pipeline and report synthetic and observed results separately.
 
 ## Files and resources
